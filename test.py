@@ -1,0 +1,1 @@
+print("VSCodeでPython実行成功！")
