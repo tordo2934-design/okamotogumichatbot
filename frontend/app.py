@@ -11,9 +11,9 @@ st.set_page_config(page_title="岡本組チャットボット", layout="wide")
 BASE_DIR = Path(__file__).resolve().parent
 
 # APIのURL
-# ローカルでは http://127.0.0.1:8000
-# 公開後はサービス側で API_URL を設定する
-API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
+# 公開環境で API_URL が設定されていればそれを使う
+# なければ Render の公開URLを使う
+API_URL = os.getenv("API_URL", "https://okamotogumichatbot.onrender.com")
 
 # 画像パス
 LOGO_PATH = BASE_DIR.parent / "img" / "ロゴ.png"
